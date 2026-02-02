@@ -1,0 +1,16 @@
+# Hexapode - PCA9685 + servos
+# Sur Raspberry Pi : adafruit_blinka fournit board.I2C()
+adafruit-circuitpython-pca9685>=3.4.0
+Adafruit-Blinka>=8.0.0
+
+# Télécommande (clavier + manette) — optionnel
+# Si "pip install -r requirements.txt" échoue à cause de pygame, installez sans :
+#   pip install adafruit-circuitpython-pca9685 Adafruit-Blinka
+# Puis séparément (souvent OK sur Python 3.11/3.12 ou Raspberry Pi) :
+#   pip install pygame
+pygame>=2.0.0; python_version < "3.13"
+
+# IMU optionnel (MPU6050 sur Raspberry Pi)
+# pip install mpu6050-raspberrypi  # + sudo apt install python3-smbus
+
+# Bluetooth : socket AF_BLUETOOTH (Linux/Raspberry Pi natif)
